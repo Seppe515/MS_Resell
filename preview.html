@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>MS_Resell | Premium Resell Clothing</title>
+
+<style>
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #0d0d0d;
+    color: #fff;
+}
+
+header {
+    padding: 25px;
+    text-align: center;
+    border-bottom: 1px solid #222;
+}
+
+header h1 {
+    letter-spacing: 3px;
+    font-size: 28px;
+}
+
+header p {
+    color: #aaa;
+    font-size: 14px;
+}
+
+.hero {
+    text-align: center;
+    padding: 80px 20px;
+}
+
+.hero h2 {
+    font-size: 40px;
+    margin-bottom: 10px;
+}
+
+.hero p {
+    color: #bbb;
+    max-width: 600px;
+    margin: auto;
+}
+
+.btn {
+    margin-top: 20px;
+    padding: 12px 25px;
+    background: white;
+    color: black;
+    border: none;
+    cursor: pointer;
+    font-weight: bold;
+    border-radius: 25px;
+}
+
+.section {
+    padding: 60px 20px;
+    text-align: center;
+}
+
+.section h3 {
+    font-size: 24px;
+    margin-bottom: 20px;
+}
+
+.products {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 20px;
+    max-width: 900px;
+    margin: auto;
+}
+
+.card {
+    background: #161616;
+    padding: 20px;
+    border-radius: 12px;
+    border: 1px solid #222;
+}
+
+.card img {
+    width: 100%;
+    border-radius: 10px;
+}
+
+.card h4 {
+    margin: 10px 0 5px;
+}
+
+.contact {
+    background: #111;
+    padding: 50px 20px;
+    text-align: center;
+}
+
+.footer {
+    text-align: center;
+    padding: 20px;
+    font-size: 12px;
+    color: #777;
+    border-top: 1px solid #222;
+}
+</style>
+
+</head>
+
+<body>
+
+<header>
+    <h1>MS_RESELL</h1>
+    <p>Premium Resell Clothing 🇧🇪</p>
+</header>
+
+<section class="hero">
+    <h2>Luxury Streetwear Resell</h2>
+    <p>
+        High-quality handpicked clothing from Belgium.  
+        Clean, stylish and premium pieces at fair prices.
+    </p>
+    <button class="btn" onclick="scrollToContact()">Contact Us</button>
+</section>
+
+<section class="section">
+    <h3>Our Pieces</h3>
+
+    <div class="products">
+        <div class="card">
+            <img src="https://via.placeholder.com/300" alt="item">
+            <h4>Premium Hoodie</h4>
+            <p>Clean & high quality</p>
+        </div>
+
+        <div class="card">
+            <img src="https://via.placeholder.com/300" alt="item">
+            <h4>Streetwear Tee</h4>
+            <p>Limited stock</p>
+        </div>
+
+        <div class="card">
+            <img src="https://via.placeholder.com/300" alt="item">
+            <h4>Designer Jacket</h4>
+            <p>Luxury resell piece</p>
+        </div>
+    </div>
+</section>
+
+<section class="contact" id="contact">
+    <h3>Contact Us</h3>
+    <p>DM us on Instagram for orders or info</p>
+    <p><b>@MS_Resell</b></p>
+</section>
+
+<div class="footer">
+    © 2026 MS_Resell - All rights reserved
+</div>
+
+<script>
+function scrollToContact() {
+    document.getElementById("contact").scrollIntoView({ behavior: "smooth" });
+}
+</script>
+
+</body>
+</html>
